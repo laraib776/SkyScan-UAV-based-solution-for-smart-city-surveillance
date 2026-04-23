@@ -1,0 +1,22 @@
+# Ignore backend
+backend/
+python_env/
+__pycache__/
+*.pyc
+
+# Ignore YOLO models
+*.pt
+*.pth
+*.weights
+runs/
+datasets/
+videos/
+
+# Node stuff
+node_modules/
+build/
+dist/
+
+# Misc
+.DS_Store
+.env
