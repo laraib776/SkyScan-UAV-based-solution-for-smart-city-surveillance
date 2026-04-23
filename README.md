@@ -1,3 +1,142 @@
+# 🚀 SkyScan: UAV-Based Smart City Surveillance System
+
+SkyScan is an advanced UAV-based surveillance system designed to enhance urban traffic monitoring and public safety using deep learning and computer vision.
+
+It improves detection accuracy in complex aerial environments by enhancing the YOLOv5n architecture and integrating state-of-the-art techniques for small object detection and real-time tracking.
+
+---
+
+## 📌 Problem Statement
+
+Existing urban surveillance systems face several challenges:
+
+- Low detection accuracy in complex environments  
+- Difficulty in detecting small objects from aerial views  
+- Blind spots and limited coverage  
+- Lack of real-time tracking and density estimation  
+- Poor integration for proactive safety systems  
+
+---
+
+## 💡 Proposed Solution
+
+SkyScan addresses these issues by building on YOLOv5n with the following enhancements:
+
+- ✅ Added **fourth detection scale (P6/64)** for better multi-scale detection  
+- ✅ Integrated **CBAM (Convolutional Block Attention Module)** for feature refinement  
+- ✅ Introduced **deeper C3 layers** for improved feature extraction  
+- ✅ Applied **SAHI (Slicing Aided Hyper Inference)** to boost small object detection  
+- ✅ Integrated **DeepSORT** for real-time multi-object tracking  
+- ✅ Optimized model using **Post Training Quantization (FP16)** for edge deployment  
+
+---
+
+## 📊 Performance
+
+SkyScan demonstrates improved performance over baseline models:
+
+- 📈 **F1-Score improved from 0.30 → 0.35**  
+- 🚀 Enhanced detection of small and occluded objects  
+- 🎯 Real-time tracking and traffic density estimation  
+
+---
+
+## 🧠 Models Used
+
+The following models were trained and compared:
+
+- YOLOv5n (Base Model)
+- YOLOv7n  
+- YOLOv11m / YOLOv11x  
+- YOLOv12n  
+
+SkyScan builds upon YOLOv5n with architectural improvements.
+
+---
+
+## 🛰️ Dataset
+
+### VisDrone-DET2019
+
+SkyScan uses the **VisDrone-DET2019 dataset**, which is specifically designed for UAV-based vision tasks.
+
+**Key Features:**
+- Captured using drones in real-world urban environments  
+- Complex scenes with:
+  - Occlusion  
+  - Scale variation  
+  - Dense object distribution  
+- Includes annotations for:
+  - Pedestrians  
+  - Vehicles  
+  - Bicycles  
+  - Other urban objects  
+
+This dataset is widely used for benchmarking UAV surveillance models.
+
+---
+
+## ⚙️ Key Features
+
+- Real-time object detection from aerial views  
+- Multi-object tracking using DeepSORT  
+- Small object detection using SAHI  
+- Edge deployment optimized model (FP16)  
+- Traffic density estimation  
+- Smart city surveillance applications  
+
+---
+
+## 🛠️ Tech Stack
+
+- Python  
+- PyTorch  
+- YOLOv5  
+- OpenCV  
+- DeepSORT  
+- SAHI  
+- FastAPI (for deployment)  
+
+---
+
+## 📦 Applications
+
+- Smart city traffic monitoring  
+- Public safety and surveillance  
+- Crowd analysis  
+- Urban planning insights  
+- UAV-based real-time analytics  
+
+---
+
+## 📌 Future Work
+
+- Integration with live UAV feeds  
+- Deployment on edge devices (Jetson, Raspberry Pi)  
+- Improved real-time analytics dashboard  
+- Multi-modal sensor integration  
+
+---
+
+## 👩‍💻 Author
+
+**Laraib Khalid**  
+Web Application Developer | AI/ML Engineer | Researcher  
+
+- GitHub: https://github.com/laraib776  
+
+---
+
+## ⭐ Acknowledgment
+
+This work is based on research conducted using UAV datasets and modern deep learning techniques for advancing smart city surveillance systems.
+
+---
+
+## 📄 License
+
+This project is for research and educational purposes.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
